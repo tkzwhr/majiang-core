@@ -8,7 +8,9 @@
   "main": "lib/index.js",
   "scripts": {
     "test": "mocha -u tdd",
-    "test:cover": "nyc -r lcov -r text npm test"
+    "test:cover": "nyc -r lcov -r text npm test",
+    "push": "yalc push",
+    "watch": "npm-watch"
   },
   "repository": {
     "type": "git",
@@ -26,6 +28,15 @@
   "homepage": "https://github.com/kobalab/majiang-core#readme",
   "devDependencies": {
     "mocha": "^11.0.1",
+    "npm-watch": "^0.13.0",
     "nyc": "^17.1.0"
+  },
+  "watch": {
+    "push": {
+      "patterns": [
+        "lib"
+      ],
+      "extensions": "js"
+    }
   }
 }
